@@ -1,9 +1,9 @@
 # Backup of the original files (kept locally, not published)
 _original_backup/
 
-# Dataset: excluded until the Kaggle licence is confirmed.
-# Download from https://www.kaggle.com/datasets/akashrane2609/f1-stint-data-with-aggression-scores
+# Dataset: not redistributed here. Download it from Kaggle (see README).
 race_data.csv
+*.csv
 
 # Python / Jupyter
 __pycache__/
